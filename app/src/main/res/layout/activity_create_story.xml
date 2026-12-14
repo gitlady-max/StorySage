@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white">
+    <EditText
+        android:id="@+id/storyTitleInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Story Title"
+        android:textSize="16sp"
+        android:layout_weight="0"/>
+    <EditText
+        android:id="@+id/storyContentInput"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:hint="Write your story here..."
+        android:textSize="16sp"
+        android:gravity="top"
+        android:minLines="5"
+        android:maxLines="10"
+        android:layout_weight="1"/>
+    <Button
+        android:id="@+id/saveStoryButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Story"
+        android:backgroundTint="@color/purple_500"
+        android:textColor="@color/white"
+        android:layout_weight="0"/>
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigationView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:menu="@menu/bottom_nav_menu"
+        app:itemIconTint="@color/nav_icon_color"
+        app:itemTextColor="@color/nav_text_color"
+        app:labelVisibilityMode="labeled"/>
+</LinearLayout>

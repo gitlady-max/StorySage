@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E6F7FF">
+
+    <!-- Search Bar at the Top -->
+    <EditText
+        android:id="@+id/searchBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Search stories..."
+        android:padding="12dp"
+        android:background="@drawable/search_box_bg"
+        android:drawableLeft="@android:drawable/ic_menu_search"
+        android:drawablePadding="8dp"
+        android:textSize="16sp"
+        android:layout_margin="16dp"/>
+
+    <!-- ScrollView containing Category Buttons -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Category Button: Teenage Love -->
+            <Button
+                android:id="@+id/btnTeenageLove"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Teenage Love"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="#E53935" />
+
+            <!-- Category Button: Spiritual -->
+            <Button
+                android:id="@+id/btnSpiritual"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Spiritual"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="#388E3C" />
+
+            <!-- Category Button: Self-Help & Motivational -->
+            <Button
+                android:id="@+id/btnSelfHelp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Self-Help &amp; Motivational"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="#1976D2" />
+
+            <!-- Category Button: Romance -->
+            <Button
+                android:id="@+id/btnRomance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Romance"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="#FF9800" />
+
+            <!-- Category Button: Horror -->
+            <Button
+                android:id="@+id/btnHorror"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Horror"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="#8E24AA" />
+
+            <!-- Category Button: Children's -->
+            <Button
+                android:id="@+id/btnChildrens"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Children's"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="#00ACC1" />
+
+            <!-- Category Button: Poetry -->
+            <Button
+                android:id="@+id/btnPoetry"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Poetry"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="#E91E63" />
+
+            <!-- Category Button: Academic Romance -->
+            <Button
+                android:id="@+id/btnAcademicRomance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Academic Romance"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="#795548" />
+
+            <!-- Category Button: Indian Stories -->
+            <Button
+                android:id="@+id/btnIndianStories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Indian Stories"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="#00796B" />
+
+            <!-- Category Button: Mystery -->
+            <Button
+                android:id="@+id/btnMystery"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mystery"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="#303F9F" />
+
+            <!-- Category Button: Dark Romance -->
+            <Button
+                android:id="@+id/btnDarkRomance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dark Romance"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="#C2185B" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation View -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigationView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:menu="@menu/bottom_nav_menu"
+        app:labelVisibilityMode="labeled"
+        app:itemIconTint="@color/nav_icon_color"
+        app:itemTextColor="@color/nav_text_color"
+        android:background="?android:attr/windowBackground"/>
+</LinearLayout>

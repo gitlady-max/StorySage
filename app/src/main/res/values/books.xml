@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Recently Reviewed Books -->
+    <string-array name="recently_reviewed_titles">
+        <item>Iron Flame</item>
+        <item>Wild Side</item>
+        <item>Code Name Verity</item>
+        <item>Fourth Wing</item>
+        <item>Book E</item>
+    </string-array>
+
+    <string-array name="recently_reviewed_authors">
+        <item>Rebecca Yarros</item>
+        <item>Author X</item>
+        <item>Elizabeth Wein</item>
+        <item>Rebecca Yarros</item>
+        <item>Author E</item>
+    </string-array>
+
+    <string-array name="recently_reviewed_descriptions">
+        <item>A thrilling new release with passion and fire.</item>
+        <item>An edgy story that defies expectations.</item>
+        <item>A suspenseful historical thriller.</item>
+        <item>A fantasy adventure that soars high.</item>
+        <item>A captivating tale of intrigue.</item>
+    </string-array>
+
+    <!-- Integer array for images with explicit type attribute -->
+    <integer-array name="recently_reviewed_images">
+        <item type="reference">@drawable/iron_flame_cover</item>
+        <item type="reference">@drawable/wild_side_cover</item>
+        <item type="reference">@drawable/code_name_verity_cover</item>
+        <item type="reference">@drawable/fourth_wing_cover</item>
+        <item type="reference">@drawable/book_e_cover</item>
+    </integer-array>
+
+    <!-- New Releases Arrays -->
+    <string-array name="new_releases_titles">
+        <item>Rooms for Rent</item>
+        <item>Night and Day</item>
+        <item>Hidden Sides</item>
+        <item>Book I</item>
+        <item>Book J</item>
+    </string-array>
+
+    <string-array name="new_releases_authors">
+        <item>Author Y</item>
+        <item>Author Z</item>
+        <item>Author A</item>
+        <item>Author I</item>
+        <item>Author J</item>
+    </string-array>
+
+    <string-array name="new_releases_descriptions">
+        <item>An engaging new story about life\'s twists.</item>
+        <item>A dynamic tale of contrasting lives.</item>
+        <item>A mystery unfolding in unexpected ways.</item>
+        <item>A fresh narrative with innovative ideas.</item>
+        <item>A captivating new release to inspire.</item>
+    </string-array>
+
+    <integer-array name="new_releases_images">
+        <item type="reference">@drawable/rooms_for_rent_cover</item>
+        <item type="reference">@drawable/night_and_day_cover</item>
+        <item type="reference">@drawable/hidden_sides_cover</item>
+        <item type="reference">@drawable/book_i_cover</item>
+        <item type="reference">@drawable/book_j_cover</item>
+    </integer-array>
+</resources>

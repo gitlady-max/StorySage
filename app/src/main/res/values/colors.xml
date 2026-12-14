@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#808080</color>
+    <color name="light_gray">#D3D3D3</color>
+
+    <!-- Theme Colors -->
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="primary">#6200EE</color>
+    <color name="pinkAccent">#FF85C8</color>
+    <color name="blue">#2196F3</color>
+    <color name="light_blue">#E3F2FD</color>
+
+    <!-- Navigation Colors -->
+    <color name="nav_icon_color">#000000</color>
+    <color name="nav_text_color">#666666</color>
+    <color name="nav_item_color">#666666</color> <!-- ✅ ADDED this missing color -->
+
+    <!-- Library Page Colors -->
+    <color name="library_background">#FAF3E0</color> <!-- Light nude background -->
+
+    <!-- Nude Colors for Library Buttons -->
+    <color name="nude1">#F5E1DA</color>  <!-- Light Peach -->
+    <color name="nude2">#EED8C8</color>  <!-- Light Beige -->
+    <color name="nude3">#E5C9B2</color>  <!-- Soft Tan -->
+    <color name="nude4">#D8B8A0</color>  <!-- Warm Taupe -->
+    <color name="nude5">#CFAF8A</color>  <!-- Earthy Nude -->
+
+    <!-- Category Colors -->
+    <color name="category_red">#F44336</color>       <!-- Teenage Love -->
+    <color name="category_green">#4CAF50</color>     <!-- Spiritual -->
+    <color name="category_blue">#2196F3</color>      <!-- Self-Help & Motivational -->
+    <color name="category_orange">#FF9800</color>    <!-- Romance -->
+    <color name="category_purple">#9C27B0</color>    <!-- Horror -->
+    <color name="category_cyan">#00BCD4</color>      <!-- Children's Stories -->
+    <color name="category_magenta">#E91E63</color>   <!-- Poetry -->
+    <color name="category_brown">#795548</color>     <!-- Academic Romance -->
+    <color name="category_teal">#009688</color>      <!-- Indian Stories -->
+    <color name="category_indigo">#3F51B5</color>    <!-- Mystery -->
+    <color name="category_darkpink">#C2185B</color>  <!-- Dark Romance -->
+
+    <color name="colorPrimary">#6A00BF</color>
+    <color name="colorPrimaryDark">#4A0080</color>
+    <color name="colorAccent">#FF4081</color>
+
+    <!-- Bottom Navigation Bar Colors -->
+    <color name="bottom_nav_color">#333333</color>  <!-- Default color for unselected items -->
+    <color name="bottom_nav_selected_color">#6A00BF</color>
+
+
+        <color name="colorPrimaryVariant">#3700B3</color>
+        <color name="colorOnPrimary">#FFFFFF</color>
+        <color name="colorSecondary">#03DAC6</color>
+        <color name="colorOnSecondary">#000000</color>
+
+        <!-- ✅ Fix missing colorBackground -->
+        <color name="colorBackground">#F5F5F5</color> <!-- Light mode background -->
+        <color name="colorDarkBackground">#121212</color> <!-- Dark mode background -->
+
+        <!-- ✅ Fix missing itemActiveIndicatorColor -->
+        <color name="itemActiveIndicatorColor">#6200EE</color>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 🌟 Light Theme -->
+    <style name="Theme.StorySage" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#03DAC6</item>
+        <item name="colorBackground">#F5F5F5</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <!-- Override the problematic attribute with a drawable reference -->
+        <item name="m3_comp_outlined_card_container_elevation">@drawable/transparent_drawable</item>
+        <item name="itemActiveIndicatorColor">@color/colorPrimary</item>
+    </style>
+
+    <!-- 🌙 Dark Theme -->
+    <style name="Theme.StorySage.Dark" parent="Theme.Material3.Dark">
+        <item name="colorPrimary">#BB86FC</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorSecondary">#03DAC6</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:statusBarColor">@color/colorPrimaryVariant</item>
+        <item name="android:navigationBarColor">@color/colorPrimary</item>
+        <item name="android:windowBackground">#121212</item>
+    </style>
+
+    <!-- 🔘 Category Button Style -->
+    <style name="CategoryButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:backgroundTint">@color/colorPrimary</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="shapeAppearanceOverlay">@style/MyShapeAppearanceOverlay</item>
+    </style>
+
+    <!-- 🟦 Unique ShapeAppearance Overlay -->
+    <style name="MyShapeAppearanceOverlay">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+</resources>

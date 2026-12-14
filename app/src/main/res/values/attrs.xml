@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="colorBackground" format="color" />
+    <attr name="itemActiveIndicatorColor" format="color" />
+    <attr name="m3_comp_outlined_card_container_elevation" format="reference" />
+</resources>
